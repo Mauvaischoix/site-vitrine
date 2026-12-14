@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QCM optométrie</title>
+  <meta name="description" content="QCM interactif d'optométrie : vision binoculaire, filtre rouge, test de Worth, Maddox, équilibre bioculaire, cylindres croisés, max convexe, acuité visuelle.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="/qcm-optique/qcm.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script src="/qcm-optique/qcm.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>QCM optométrie</h1>
+    <p>Vision binoculaire, examen de vue, réfraction. 7 réponses par question, une seule est juste.</p>
+    <div class="bar"><i id="prog"></i></div>
+    <div class="meta"><span id="count">Question 1</span><span id="score">Score : 0</span></div>
+  </header>
+  <section class="card" id="quiz">
+    <p class="theme" id="theme"></p>
+    <p class="q" id="q"><noscript>Ce QCM a besoin de JavaScript pour fonctionner.</noscript></p>
+    <div class="opts" id="opts"></div>
+    <div class="fb" id="fb"></div>
+    <button class="next" id="next" type="button">Question suivante</button>
+  </section>
+  <section class="card" id="end">
+    <p class="theme">Résultat</p>
+    <p class="big" id="final"></p>
+    <p id="msg"></p>
+    <div class="row">
+      <button class="main" id="again" type="button">Recommencer tout</button>
+      <button id="redo" type="button">Refaire mes erreurs</button>
+    </div>
+  </section>
+</main>
+</body>
+</html>

@@ -4,6 +4,9 @@ Chaque IA : lis ce fichier en arrivant. En partant, ajoute une entrée EN HAUT (
 
 ---
 
+## 2026-12-15 — Claude (QCM optométrie)
+- Fait : /qcm-optique/ (page cachée : non liée, noindex) = QCM optométrie repris de l'artefact du propriétaire, questions inchangées ; CSS/JS séparés (CSP), polices système. CSP + X-Robots-Tag dans _headers, exception de vérification élargie.
+
 ## 2026-12-14 — Claude (QCM de révision)
 - Fait : /qcm/ (page cachée : non liée, noindex) = QCM Éco-gestion/Droit/Marketing repris de l'artefact du propriétaire, questions inchangées ; CSS et JS séparés (CSP), polices système au lieu de Google Fonts. CSP dédiée + X-Robots-Tag dans _headers, exception ajoutée à la vérification.
 - Reste : rien.
