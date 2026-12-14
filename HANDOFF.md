@@ -4,6 +4,10 @@ Chaque IA : lis ce fichier en arrivant. En partant, ajoute une entrée EN HAUT (
 
 ---
 
+## 2026-12-14 — Claude (QCM de révision)
+- Fait : /qcm/ (page cachée : non liée, noindex) = QCM Éco-gestion/Droit/Marketing repris de l'artefact du propriétaire, questions inchangées ; CSS et JS séparés (CSP), polices système au lieu de Google Fonts. CSP dédiée + X-Robots-Tag dans _headers, exception ajoutée à la vérification.
+- Reste : rien.
+
 ## 2026-11-21 — Claude (CRM : score sans « IA »)
 - Fait : les pastilles de score affichent seulement le chiffre (l'en-tête « Priorisé par l'IA » et le tri « Score IA » le précisent déjà) ; libellé complet gardé pour les lecteurs d'écran.
 
