@@ -1,0 +1,44 @@
+/* QCM de révision (Éco-gestion, Droit, Marketing). Repris de l'artefact du propriétaire, adapté à la CSP du site (aucun style en ligne, polices système). */
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e4f3f8);--card:light-dark(#ffffff,#0d3242);--line:light-dark(#b9dbe6,#1d4c5e);--acc:#ff2e7e;--ok:light-dark(#0f7a4a,#4fd18f);--okbg:light-dark(#dcf5e8,#0f3a2a);--ko:light-dark(#b3123f,#ff6d9b);--kobg:light-dark(#ffe1eb,#3d1426);--mut:light-dark(#40616e,#9cc0cd)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;line-height:1.05;margin:0;letter-spacing:-.01em}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.entete{background:#06222e;color:#e4f3f8;padding:28px 16px 22px}
+.w{max-width:820px;margin:0 auto}
+.entete h1{font-size:clamp(32px,6vw,48px)}
+.entete p{margin:8px 0 0;color:#9cc0cd}
+.f{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.f button{min-height:44px;padding:8px 16px;border-radius:22px;border:1px solid #2b6377;background:transparent;color:#e4f3f8}
+.f button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+main{padding:22px 16px 48px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-weight:600}
+.bar{height:8px;background:var(--line);border-radius:4px;margin:10px 0 20px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+.q{background:var(--card);border-radius:14px;padding:22px 18px;border:1px solid var(--line)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--acc);margin-bottom:6px}
+.q h2{font-size:clamp(20px,3.6vw,26px);line-height:1.25;margin-bottom:18px}
+.opts{display:grid;gap:10px}
+.opts button{display:flex;gap:12px;align-items:flex-start;text-align:left;min-height:48px;padding:12px 14px;border-radius:10px;border:2px solid var(--line);background:transparent;transition:border-color .15s,background .15s}
+.opts button:hover:not(:disabled){border-color:var(--ink)}
+.opts button b{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--line);font-size:14px}
+.opts button:disabled{cursor:default}
+.opts .ok{border-color:var(--ok);background:var(--okbg)}
+.opts .ok b{background:var(--ok);color:#fff}
+.opts .ko{border-color:var(--ko);background:var(--kobg)}
+.opts .ko b{background:var(--ko);color:#fff}
+.fb{margin-top:16px;padding:14px 16px;border-radius:10px;font-weight:600}
+.fb.ok{background:var(--okbg);color:var(--ok)}
+.fb.ko{background:var(--kobg);color:var(--ko)}
+.fb p{margin:6px 0 0;font-weight:400;color:var(--ink)}
+.nav{display:flex;justify-content:flex-end;margin-top:18px}
+.nav--centre{justify-content:center;gap:10px;flex-wrap:wrap}
+.btn{min-height:48px;padding:10px 22px;border-radius:24px;border:0;background:var(--ink);color:var(--bg);font-weight:600}
+.end{text-align:center;padding:30px 18px}
+.end .big{font-size:64px;font-weight:700;color:var(--acc);line-height:1}
+.rev{text-align:left;margin-top:24px}
+.rev h2{font-size:22px}
+.rev div{padding:12px 0;border-top:1px solid var(--line)}
+.rev small{color:var(--mut)}
